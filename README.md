@@ -2,7 +2,7 @@
 
 <br/>
 
-## 🧰 Tech Stack
+## tech stack
 
 <div align="center">
 
@@ -22,7 +22,7 @@
 <br/>
 <br/>
 
-## 🏆 Hackathon Achievements
+## hackathons ive competed in btw
 <div align="left">
 
 ```
@@ -37,7 +37,7 @@
 
 <br/><br/>
 
-## 📊 GitHub Stats
+## github stats
 
 <div align="left">
 
@@ -55,7 +55,7 @@
 <br/>
 <br/>
 
-## ⚡ About Me
+## about me fr
 
 ```python
 krish = {
@@ -68,11 +68,11 @@ krish = {
 
 <br/>
 
-## 📫 Connect
+## connect
 
 <div align="center">
 
-GitHub (well you're already here :D): @krishsakthivel <br/>
+GitHub (yo u already here bro 😭): @krishsakthivel <br/>
 Devpost: @krishsakthivel
 
 </div>
